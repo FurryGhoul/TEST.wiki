@@ -1,2 +1,2 @@
 Page 2 
-https://github.com/FurryGhoul/TEST.wiki.git
+https://github.com/FurryGhoul/TEST/wiki
